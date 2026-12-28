@@ -14,7 +14,6 @@ import {
   MatEndDate,
   MatStartDate
 } from "@angular/material/datepicker";
-import {provideNativeDateAdapter} from "@angular/material/core";
 import {MatChip} from "@angular/material/chips";
 import {MatTab, MatTabGroup} from "@angular/material/tabs";
 import {AccountGroupListComponent} from "./account-group-list/account-group-list.component";
@@ -29,7 +28,6 @@ import {MatSlideToggle} from "@angular/material/slide-toggle";
 
 @Component({
   selector: 'app-book-details',
-  providers: [provideNativeDateAdapter()],
   imports: [
     MatButton,
     MatIcon,

@@ -1,6 +1,6 @@
 import {Component, effect, Input, signal} from '@angular/core';
 import {BookkeepingService} from "../../../bookkeeping.service";
-import {MatOptgroup, MatOption, provideNativeDateAdapter} from "@angular/material/core";
+import {MatOptgroup, MatOption} from "@angular/material/core";
 import {FormControl, FormGroup, FormsModule, ReactiveFormsModule, Validators} from "@angular/forms";
 import {MatFormField, MatLabel} from "@angular/material/form-field";
 import {MatInput, MatInputModule} from "@angular/material/input";
@@ -46,7 +46,6 @@ import {toSignal} from "@angular/core/rxjs-interop";
     MatAutocomplete,
     MatAutocompleteTrigger,
   ],
-  providers: [provideNativeDateAdapter()],
   templateUrl: './transaction-creation.component.html',
   styleUrl: './transaction-creation.component.scss'
 })

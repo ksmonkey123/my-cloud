@@ -9,6 +9,7 @@ import {provideToastr} from "ngx-toastr";
 import {TranslocoHttpLoader} from './transloco-loader';
 import {provideTransloco} from '@jsverse/transloco';
 import {providePaginatorI18n} from "./common/paginator-i18n.provider";
+import {provideDateAdapters} from "./common/monday-date-adapter";
 
 export const appConfig: ApplicationConfig = {
   providers: [
@@ -18,6 +19,7 @@ export const appConfig: ApplicationConfig = {
     provideContentTypeInterceptor(),
     provideToastr(),
     provideHttpClient(),
+    ...provideDateAdapters(),
     provideTransloco({
       config: {
         availableLangs: ['de', 'en'],

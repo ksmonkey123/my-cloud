@@ -15,7 +15,6 @@ import {takeUntil} from "rxjs";
 
 @Component({
   selector: 'app-bookkeeping',
-  providers: [],
   imports: [
     MatCard,
     MatCardContent,
