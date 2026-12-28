@@ -16,19 +16,19 @@
         </mat-expansion-panel-header>
         <mat-form-field>
           <mat-label>{{ t("generic.language") }}</mat-label>
-          <mat-select [value]="(userDetails$ | async)?.languageCode" (selectionChange)="onLanguageChange($event.value)">
+          <mat-select [value]="$safeNavigationMigration((userDetails$ | async)?.languageCode)" (selectionChange)="onLanguageChange($event.value)">
             @for (lang of languages; track lang) {
               <mat-option [value]="lang">{{ t("language." + lang + ".translated") }}</mat-option>
             }
           </mat-select>
         </mat-form-field>
         <mat-slide-toggle [disabled]="auth.authInfo()?.username === name"
-                          [ngModel]="(userDetails$ | async)?.enabled"
+                          [ngModel]="$safeNavigationMigration((userDetails$ | async)?.enabled)"
                           (toggleChange)="toggleEnabled()">
           {{ t("settings.users.label.enabled") }}
         </mat-slide-toggle>
         <mat-slide-toggle [disabled]="auth.authInfo()?.username === name"
-                          [ngModel]="(userDetails$ | async)?.admin"
+                          [ngModel]="$safeNavigationMigration((userDetails$ | async)?.admin)"
                           (toggleChange)="toggleAdmin()">
           {{ t("settings.users.label.admin") }}
         </mat-slide-toggle>
@@ -45,7 +45,7 @@
       </mat-expansion-panel-header>
       @for (role of (roleList$ | async); track $index) {
         <mat-slide-toggle
-          [checked]="(userDetails$ | async)?.roles?.includes(role.name)"
+          [checked]="$safeNavigationMigration((userDetails$ | async)?.roles?.includes(role.name))"
           (toggleChange)="toggleRole(role.name)">
           {{ role.name }}
         </mat-slide-toggle>

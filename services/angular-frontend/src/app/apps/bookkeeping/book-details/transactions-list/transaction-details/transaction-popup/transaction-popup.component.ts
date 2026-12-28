@@ -1,4 +1,4 @@
-import {Component, Inject} from '@angular/core';
+import {Component, Inject, ChangeDetectionStrategy} from '@angular/core';
 import {FormControl, FormGroup, FormsModule, ReactiveFormsModule} from "@angular/forms";
 import {MatButton} from "@angular/material/button";
 import {
@@ -30,6 +30,7 @@ import {TranslocoPipe} from "@jsverse/transloco";
     TranslocoPipe
   ],
     templateUrl: './transaction-popup.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './transaction-popup.component.scss'
 })
 export class TransactionPopupComponent {

@@ -1,4 +1,4 @@
-import {AfterViewInit, Component, DestroyRef, inject} from '@angular/core';
+import {AfterViewInit, Component, DestroyRef, inject, ChangeDetectionStrategy} from '@angular/core';
 import {EventType, Router, RouterOutlet} from '@angular/router';
 import {MatIconRegistry} from "@angular/material/icon";
 import {AuthService} from "./common/auth.service";
@@ -12,6 +12,7 @@ import {takeUntilDestroyed} from "@angular/core/rxjs-interop";
   selector: 'app-root',
   imports: [NavbarComponent, RouterOutlet],
   templateUrl: './app.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './app.component.scss'
 })
 export class AppComponent implements AfterViewInit {

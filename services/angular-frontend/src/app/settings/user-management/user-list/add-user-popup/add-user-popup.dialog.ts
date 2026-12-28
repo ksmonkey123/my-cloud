@@ -1,4 +1,4 @@
-import {Component} from '@angular/core';
+import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {
   MatDialogActions,
   MatDialogClose,
@@ -34,6 +34,7 @@ import {languages} from "../../../../common/language.model";
     TranslocoDirective
   ],
     templateUrl: './add-user-popup.dialog.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './add-user-popup.dialog.scss'
 })
 export class AddUserPopupDialog {

@@ -1,4 +1,4 @@
-import {Component, Input} from '@angular/core';
+import {Component, Input, ChangeDetectionStrategy} from '@angular/core';
 import {BookkeepingService} from "../../bookkeeping.service";
 import {
   MatAccordion,
@@ -32,6 +32,7 @@ import {MoneyUtil} from "../../model/moneyUtil";
 
   ],
   templateUrl: './account-group-list.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './account-group-list.component.scss'
 })
 export class AccountGroupListComponent {

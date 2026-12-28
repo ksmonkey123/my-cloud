@@ -1,4 +1,4 @@
-import {Component} from '@angular/core';
+import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {
   MatDialogActions,
   MatDialogClose,
@@ -28,6 +28,7 @@ import {TranslocoPipe} from "@jsverse/transloco";
     TranslocoPipe
   ],
     templateUrl: './link-edit-popup.dialog.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './link-edit-popup.dialog.scss'
 })
 export class LinkEditPopupDialog {

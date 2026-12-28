@@ -1,4 +1,4 @@
-import {Component, effect} from '@angular/core';
+import {Component, effect, ChangeDetectionStrategy} from '@angular/core';
 import {
   AbstractControl,
   FormControl,
@@ -44,6 +44,7 @@ import {trimmedNonEmptyString} from "../../utils";
 
   ],
   templateUrl: './account-settings.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './account-settings.component.scss'
 })
 export class AccountSettingsComponent {

@@ -2,7 +2,7 @@ import {ApplicationConfig, isDevMode} from '@angular/core';
 import {provideRouter, withHashLocation} from '@angular/router';
 
 import {routes} from './app.routes';
-import {provideHttpClient, withInterceptorsFromDi} from "@angular/common/http";
+import {provideHttpClient, withInterceptorsFromDi, withXhr} from "@angular/common/http";
 import {provideTokenInterceptor} from "./common/token.interceptor";
 import {provideContentTypeInterceptor} from "./common/contenttype.interceptor";
 import {provideRetoast} from "ngx-retoast";
@@ -14,11 +14,11 @@ import {provideDateAdapters} from "./common/monday-date-adapter";
 export const appConfig: ApplicationConfig = {
   providers: [
     provideRouter(routes, withHashLocation()),
-    provideHttpClient(withInterceptorsFromDi()),
+    provideHttpClient(withXhr(), withInterceptorsFromDi()),
     provideTokenInterceptor(),
     provideContentTypeInterceptor(),
     provideRetoast(),
-    provideHttpClient(),
+    provideHttpClient(withXhr()),
     ...provideDateAdapters(),
     provideTransloco({
       config: {

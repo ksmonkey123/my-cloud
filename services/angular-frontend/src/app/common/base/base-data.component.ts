@@ -1,8 +1,9 @@
-import {Component, EventEmitter, OnDestroy, Output, signal} from "@angular/core";
+import {Component, EventEmitter, OnDestroy, Output, signal, ChangeDetectionStrategy} from "@angular/core";
 import {interval, Observable, Subject, Subscription, take, takeUntil} from "rxjs";
 import {ErrorUtils} from "../error.utils";
 
-@Component({template: ''})
+@Component({changeDetection: ChangeDetectionStrategy.Eager,
+template: ''})
 export abstract class BaseDataComponent<T> implements OnDestroy {
 
   protected readonly processingState = signal(ProcessingState.INITIAL)

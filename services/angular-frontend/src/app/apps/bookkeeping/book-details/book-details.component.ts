@@ -1,4 +1,4 @@
-import {Component, OnDestroy, OnInit} from '@angular/core';
+import {Component, OnDestroy, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import {ActivatedRoute, Params, Router, RouterLink} from "@angular/router";
 import {BookkeepingService} from "../bookkeeping.service";
 import {MatButton} from "@angular/material/button";
@@ -59,6 +59,7 @@ import {MatSlideToggle} from "@angular/material/slide-toggle";
     MatSlideToggle,
   ],
   templateUrl: './book-details.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './book-details.component.scss'
 })
 export class BookDetailsComponent implements OnInit, OnDestroy {

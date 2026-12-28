@@ -11,7 +11,7 @@
       </mat-expansion-panel-header>
       <mat-form-field>
         <mat-label>{{ t("generic.language") }}</mat-label>
-        <mat-select [value]="authService.authInfo()?.languageCode" (selectionChange)="onLanguageChange($event.value)">
+        <mat-select [value]="$safeNavigationMigration(authService.authInfo()?.languageCode)" (selectionChange)="onLanguageChange($event.value)">
           @for (lang of languages; track lang) {
             <mat-option [value]="lang">{{ t("language." + lang + ".self") }}</mat-option>
           }

@@ -1,4 +1,4 @@
-import {Component, Inject} from '@angular/core';
+import {Component, Inject, ChangeDetectionStrategy} from '@angular/core';
 import {MatButton} from "@angular/material/button";
 import {
   MAT_DIALOG_DATA,
@@ -22,6 +22,7 @@ import {TranslocoPipe} from "@jsverse/transloco";
     TranslocoPipe
   ],
   templateUrl: './simple-modal.dialog.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './simple-modal.dialog.scss'
 })
 export class SimpleModalDialog {

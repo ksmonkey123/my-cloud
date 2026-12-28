@@ -1,4 +1,4 @@
-import {Component} from '@angular/core';
+import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {TranslocoPipe} from "@jsverse/transloco";
 import {
   MatDialogActions,
@@ -30,6 +30,7 @@ import {MatSlideToggle} from "@angular/material/slide-toggle";
     MatSlideToggle
   ],
   templateUrl: './feature-create-popup.dialog.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './feature-create-popup.dialog.scss'
 })
 export class FeatureCreatePopup {

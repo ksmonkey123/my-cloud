@@ -1,4 +1,4 @@
-import {Component, OnDestroy} from '@angular/core';
+import {Component, OnDestroy, ChangeDetectionStrategy} from '@angular/core';
 import {BookkeepingService} from "../../bookkeeping.service";
 import {
   MatCell,
@@ -53,6 +53,7 @@ import {MoneyUtil} from "../../model/moneyUtil";
     TranslocoPipe,
   ],
   templateUrl: './transactions-list.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './transactions-list.component.scss'
 })
 export class TransactionsListComponent implements OnDestroy {

@@ -1,4 +1,4 @@
-import {Component, effect} from '@angular/core';
+import {Component, effect, ChangeDetectionStrategy} from '@angular/core';
 import {AuthService} from "../common/auth.service";
 import {MatCard, MatCardContent, MatCardHeader, MatCardTitle} from "@angular/material/card";
 import {MatIcon} from "@angular/material/icon";
@@ -22,6 +22,7 @@ import {FeaturesService} from "../common/features.service";
     TranslocoPipe
   ],
   templateUrl: './home.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './home.component.scss'
 })
 export class HomeComponent {

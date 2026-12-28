@@ -1,4 +1,4 @@
-import {Component, Inject} from '@angular/core';
+import {Component, Inject, ChangeDetectionStrategy} from '@angular/core';
 import {
   MAT_DIALOG_DATA,
   MatDialog,
@@ -29,6 +29,7 @@ import {TranslocoPipe} from "@jsverse/transloco";
     TranslocoPipe
   ],
     templateUrl: './group-popup.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './group-popup.component.scss'
 })
 export class GroupPopupComponent {

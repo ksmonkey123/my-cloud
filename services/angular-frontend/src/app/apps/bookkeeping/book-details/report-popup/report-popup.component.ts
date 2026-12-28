@@ -1,4 +1,4 @@
-import {Component, Inject} from '@angular/core';
+import {Component, Inject, ChangeDetectionStrategy} from '@angular/core';
 import {
   MAT_DIALOG_DATA,
   MatDialog,
@@ -34,6 +34,7 @@ import {AccountType} from "../../model/accountType";
     TranslocoPipe
   ],
   templateUrl: './report-popup.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './report-popup.component.scss'
 })
 export class ReportPopupComponent {

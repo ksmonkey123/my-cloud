@@ -1,4 +1,4 @@
-import {Component, OnInit} from '@angular/core';
+import {Component, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import {Account, UserManagementService} from "../user-management.service";
 import { AsyncPipe } from "@angular/common";
 import {MatCard, MatCardContent} from "@angular/material/card";
@@ -51,6 +51,7 @@ import {TranslocoPipe, TranslocoService} from "@jsverse/transloco";
     TranslocoPipe
 ],
   templateUrl: './user-list.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './user-list.component.scss'
 })
 export class UserListComponent implements OnInit {

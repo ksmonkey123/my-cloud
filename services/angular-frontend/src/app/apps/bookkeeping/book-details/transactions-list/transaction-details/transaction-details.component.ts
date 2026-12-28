@@ -1,4 +1,4 @@
-import {Component, Input} from '@angular/core';
+import {Component, Input, ChangeDetectionStrategy} from '@angular/core';
 import {BookkeepingService,} from "../../../bookkeeping.service";
 import {MatCard, MatCardContent} from "@angular/material/card";
 import {MatIcon} from "@angular/material/icon";
@@ -24,6 +24,7 @@ import {MoneyUtil} from "../../../model/moneyUtil";
     TranslocoPipe,
   ],
   templateUrl: './transaction-details.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './transaction-details.component.scss'
 })
 export class TransactionDetailsComponent {

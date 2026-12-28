@@ -1,4 +1,4 @@
-import {Component, Inject} from '@angular/core';
+import {Component, Inject, ChangeDetectionStrategy} from '@angular/core';
 import {
   MAT_DIALOG_DATA,
   MatDialog,
@@ -35,6 +35,7 @@ import {AccountType, AccountTypeUtil} from "../../../model/accountType";
     TranslocoPipe,
   ],
   templateUrl: './account-popup.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './account-popup.component.scss'
 })
 export class AccountPopupComponent {

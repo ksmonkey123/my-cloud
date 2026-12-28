@@ -1,4 +1,4 @@
-import {Component, effect, Input, signal} from '@angular/core';
+import {Component, effect, Input, signal, ChangeDetectionStrategy} from '@angular/core';
 import {BookkeepingService} from "../../../bookkeeping.service";
 import {MatOptgroup, MatOption} from "@angular/material/core";
 import {FormControl, FormGroup, FormsModule, ReactiveFormsModule, Validators} from "@angular/forms";
@@ -47,6 +47,7 @@ import {toSignal} from "@angular/core/rxjs-interop";
     MatAutocompleteTrigger,
   ],
   templateUrl: './transaction-creation.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './transaction-creation.component.scss'
 })
 export class TransactionCreationComponent {

@@ -1,4 +1,4 @@
-import {Component} from '@angular/core';
+import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {UserManagementService} from "../user-management.service";
 import {AsyncPipe} from "@angular/common";
 import {ActivatedRoute, RouterLink} from "@angular/router";
@@ -41,6 +41,7 @@ import {LanguageCode, languages} from "../../../common/language.model";
     MatOption
   ],
   templateUrl: './user-details.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './user-details.component.scss'
 })
 export class UserDetailsComponent {

@@ -1,4 +1,4 @@
-import {Component} from '@angular/core';
+import {Component, ChangeDetectionStrategy} from '@angular/core';
 import {AsyncPipe} from "@angular/common";
 import {MatCard, MatCardContent} from "@angular/material/card";
 import {
@@ -45,6 +45,7 @@ import {TranslocoDirective, TranslocoService} from "@jsverse/transloco";
     TranslocoDirective
   ],
   templateUrl: './shortener.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './shortener.component.scss'
 })
 export class ShortenerComponent {
