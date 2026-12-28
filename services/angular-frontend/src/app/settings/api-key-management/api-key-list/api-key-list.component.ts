@@ -17,7 +17,7 @@ import {MatButton, MatIconButton} from "@angular/material/button";
 import {MatIcon} from "@angular/material/icon";
 import {MatChip, MatChipSet} from "@angular/material/chips";
 import {SimpleModalService} from "../../../common/simple-modal/simple-modal.service";
-import {ToastrService} from "ngx-toastr";
+import {RetoastService} from "ngx-retoast";
 import {MatExpansionPanel, MatExpansionPanelHeader, MatExpansionPanelTitle} from "@angular/material/expansion";
 import {of, takeUntil} from "rxjs";
 import {translate, TranslocoPipe} from "@jsverse/transloco";
@@ -65,7 +65,7 @@ export class ApiKeyListComponent extends BaseDataComponent<ApiKey[]> implements 
   constructor(
     private readonly service: ApiKeyManagementService,
     private readonly modal: SimpleModalService,
-    private readonly toast: ToastrService,
+    private readonly toastr: RetoastService,
     private readonly clipboard: Clipboard,
     private readonly snackbar: MatSnackBar,
   ) {
@@ -110,11 +110,11 @@ export class ApiKeyListComponent extends BaseDataComponent<ApiKey[]> implements 
             this.service.delete(key.name)
               .subscribe({
                 next: () => {
-                  this.toast.success(translate("settings.api-keys.modal.delete.success"))
+                  this.toastr.success(translate("settings.api-keys.modal.delete.success"))
                   this.service.setLocalDataChanges({removed: [key]})
                 },
                 error: error => {
-                  this.toast.error(error?.error?.message, translate("settings.api-keys.modal.delete.error"))
+                  this.toastr.error(error?.error?.message, translate("settings.api-keys.modal.delete.error"))
                 }
               })
           }

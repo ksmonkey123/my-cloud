@@ -21,7 +21,7 @@ import {MatChip} from "@angular/material/chips";
 import {ActivatedRoute, Router} from "@angular/router";
 import {MatButton} from "@angular/material/button";
 import {MatIcon} from "@angular/material/icon";
-import {ToastrService} from "ngx-toastr";
+import {RetoastService} from "ngx-retoast";
 import {MatDialog} from "@angular/material/dialog";
 import {AddUserPopupDialog, DialogResult} from "./add-user-popup/add-user-popup.dialog";
 import {TranslocoPipe, TranslocoService} from "@jsverse/transloco";
@@ -62,7 +62,7 @@ export class UserListComponent implements OnInit {
               public readonly auth: AuthService,
               private readonly router: Router,
               private readonly route: ActivatedRoute,
-              private readonly toastr: ToastrService,
+              private readonly toastr: RetoastService,
               private readonly translation: TranslocoService,
               private readonly dialog: MatDialog) {
     this.list$ = svc.accountList$

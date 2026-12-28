@@ -3965,8 +3965,8 @@ __metadata:
     "@angular/platform-browser": "npm:^21.1.3"
     "@angular/router": "npm:^21.1.3"
     "@jsverse/transloco": "npm:8.2.1"
+    ngx-retoast: "npm:^1.0.2"
     ngx-skeleton-loader: "npm:^12.0.0"
-    ngx-toastr: "npm:^20.0.3"
     rxjs: "npm:^7.8.2"
     tslib: "npm:^2.3.0"
     typescript: "npm:~5.9.3"
@@ -4792,6 +4792,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"ngx-retoast@npm:^1.0.2":
+  version: 1.0.2
+  resolution: "ngx-retoast@npm:1.0.2"
+  dependencies:
+    tslib: "npm:^2.3.0"
+  peerDependencies:
+    "@angular/cdk": ">=20.0.0 <23.0.0"
+    "@angular/common": ">=20.0.0 <23.0.0"
+    "@angular/core": ">=20.0.0 <23.0.0"
+    "@angular/platform-browser": ">=20.0.0 <23.0.0"
+    rxjs: ^7.8.2
+  checksum: 10c0/69ada3173d9637f5fdafe76baee8536512671415f8269d21f256f8caa85d8f76093ab235a9c64b107be77799d2c58e6dacf98d8b9ddf8390848974e1dcb21ce9
+  languageName: node
+  linkType: hard
+
 "ngx-skeleton-loader@npm:^12.0.0":
   version: 12.0.0
   resolution: "ngx-skeleton-loader@npm:12.0.0"
@@ -4801,19 +4816,6 @@ __metadata:
     "@angular/common": ">=19.0.0"
     "@angular/core": ">=19.0.0"
   checksum: 10c0/daf4949174b4810e3067f8820de1f2be3f6b13830a03ad8246785ec4c131c973d23a5580a7954544b877c520d6aa1f6ef468b7e66bd0783d402235a2b2eb5d36
-  languageName: node
-  linkType: hard
-
-"ngx-toastr@npm:^20.0.3":
-  version: 20.0.3
-  resolution: "ngx-toastr@npm:20.0.3"
-  dependencies:
-    tslib: "npm:^2.8.1"
-  peerDependencies:
-    "@angular/common": ^21.0.0
-    "@angular/core": ^21.0.0
-    rxjs: ^7.8.2
-  checksum: 10c0/09d861e66ce9039658b5072ffdf243495b4ec53afb6a52262b8baa061d50d7bb8e15d4a8ec4f9d52db0f4b95eee7d8f6a245f5cce749dae9cba8dcca9d2b9df2
   languageName: node
   linkType: hard
 
@@ -6047,7 +6049,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:^2.0.0, tslib@npm:^2.1.0, tslib@npm:^2.2.0, tslib@npm:^2.3.0, tslib@npm:^2.4.0, tslib@npm:^2.8.1":
+"tslib@npm:^2.0.0, tslib@npm:^2.1.0, tslib@npm:^2.2.0, tslib@npm:^2.3.0, tslib@npm:^2.4.0":
   version: 2.8.1
   resolution: "tslib@npm:2.8.1"
   checksum: 10c0/9c4759110a19c53f992d9aae23aac5ced636e99887b51b9e61def52611732872ff7668757d4e4c61f19691e36f4da981cd9485e869b4a7408d689f6bf1f14e62

@@ -1,6 +1,6 @@
 import {Injectable, OnDestroy, signal} from "@angular/core";
 import {HttpClient} from "@angular/common/http";
-import {ToastrService} from "ngx-toastr";
+import {RetoastService} from "ngx-retoast";
 import {BehaviorSubject, Subject, takeUntil} from "rxjs";
 import {TranslocoService} from "@jsverse/transloco";
 import {toDateString} from "../../utils";
@@ -16,7 +16,7 @@ export class BookkeepingService implements OnDestroy {
 
   constructor(
     private readonly http: HttpClient,
-    private readonly toastr: ToastrService,
+    private readonly toastr: RetoastService,
     private readonly translation: TranslocoService) {
   }
 

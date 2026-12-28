@@ -5,7 +5,7 @@ import {routes} from './app.routes';
 import {provideHttpClient, withInterceptorsFromDi} from "@angular/common/http";
 import {provideTokenInterceptor} from "./common/token.interceptor";
 import {provideContentTypeInterceptor} from "./common/contenttype.interceptor";
-import {provideToastr} from "ngx-toastr";
+import {provideRetoast} from "ngx-retoast";
 import {TranslocoHttpLoader} from './transloco-loader';
 import {provideTransloco} from '@jsverse/transloco';
 import {providePaginatorI18n} from "./common/paginator-i18n.provider";
@@ -17,7 +17,7 @@ export const appConfig: ApplicationConfig = {
     provideHttpClient(withInterceptorsFromDi()),
     provideTokenInterceptor(),
     provideContentTypeInterceptor(),
-    provideToastr(),
+    provideRetoast(),
     provideHttpClient(),
     ...provideDateAdapters(),
     provideTransloco({

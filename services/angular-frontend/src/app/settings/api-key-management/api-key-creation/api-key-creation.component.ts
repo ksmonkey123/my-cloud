@@ -9,7 +9,7 @@ import {MatButton} from "@angular/material/button";
 import {translate, TranslocoPipe} from "@jsverse/transloco";
 import {ApiKeyManagementService} from "../api-key-management.service";
 import {map, of, takeUntil} from "rxjs";
-import {ToastrService} from "ngx-toastr";
+import {RetoastService} from "ngx-retoast";
 import {BaseDataComponent} from "../../../common/base/base-data.component";
 import {mapChangeSet, patchState} from "../../../common/base/base-local-data-change-service.service";
 
@@ -56,7 +56,7 @@ export class ApiKeyCreationComponent extends BaseDataComponent<string[]> impleme
 
   constructor(private readonly authService: AuthService,
               private readonly service: ApiKeyManagementService,
-              private readonly toastr: ToastrService
+              private readonly toastr: RetoastService
   ) {
     super();
   }

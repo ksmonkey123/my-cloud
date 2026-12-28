@@ -17,7 +17,7 @@ import {
 } from "@angular/material/table";
 import {MatCard, MatCardContent} from "@angular/material/card";
 import {MatSlideToggle} from "@angular/material/slide-toggle";
-import {ToastrService} from "ngx-toastr";
+import {RetoastService} from "ngx-retoast";
 import {MatIcon} from "@angular/material/icon";
 import {MatMiniFabButton} from "@angular/material/button";
 import {SimpleModalService} from "../../common/simple-modal/simple-modal.service";
@@ -52,7 +52,7 @@ export class FeaturesManagementComponent extends BaseDataComponent<Feature[]> im
   displayedColumns = ['id', 'enabled', 'delete']
 
   constructor(private readonly service: FeaturesManagementService,
-              private readonly toastr: ToastrService,
+              private readonly toastr: RetoastService,
               private readonly transloco: TranslocoService,
               private readonly modal: SimpleModalService,
               private readonly dialog: MatDialog,
