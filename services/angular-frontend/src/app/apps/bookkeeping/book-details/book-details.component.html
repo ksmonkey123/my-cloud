@@ -24,8 +24,8 @@
         </mat-card-header>
         <mat-card-content>
           <p>
-            <mat-chip color="secondary" highlighted>{{ book.summary.openingDate.toLocaleDateString() }}
-              - {{ book.summary.closingDate.toLocaleDateString() }}
+            <mat-chip color="secondary" highlighted>
+              {{ formattedDateString(book.summary.openingDate) }} - {{ formattedDateString(book.summary.closingDate) }}
             </mat-chip>
           </p>
           @if (book.summary.description) {

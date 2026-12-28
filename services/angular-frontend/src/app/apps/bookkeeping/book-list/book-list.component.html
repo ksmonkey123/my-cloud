@@ -1,6 +1,8 @@
 <div class="page-body">
   <div class="close-toggle">
-    <mat-slide-toggle [checked]="includeClosed" (change)="onToggle($event)">{{"bookkeeping.books.include-closed" | transloco}}</mat-slide-toggle>
+    <mat-slide-toggle [checked]="includeClosed"
+                      (change)="onToggle($event)">{{ "bookkeeping.books.include-closed" | transloco }}
+    </mat-slide-toggle>
   </div>
   <div class="nav-flexbox">
     <mat-card appearance="raised" class="nav-flex-item" routerLink="./new">
@@ -34,8 +36,8 @@
           </mat-card-header>
           <mat-card-content>
             <p>
-              <mat-chip highlighted color="primary">{{ item.openingDate.toLocaleDateString() }}
-                - {{ item.closingDate.toLocaleDateString() }}
+              <mat-chip highlighted color="primary">
+                {{ formattedDateString(item.openingDate) }} - {{ formattedDateString(item.closingDate) }}
               </mat-chip>
             </p>
           </mat-card-content>

@@ -22,7 +22,7 @@ import {MatDialog} from "@angular/material/dialog";
 import {ReportPopupComponent} from "./report-popup/report-popup.component";
 import {TranslocoDirective, TranslocoPipe} from "@jsverse/transloco";
 import {MatProgressBar} from "@angular/material/progress-bar";
-import {toDateString} from "../../../utils";
+import {formattedDateString, toDateString} from "../../../utils";
 import {Book} from "../model/book";
 import {MatSlideToggle} from "@angular/material/slide-toggle";
 
@@ -190,6 +190,8 @@ export class BookDetailsComponent implements OnInit, OnDestroy {
       queryParams: {tab: tabIndexToName(index)},
     })
   }
+
+  protected readonly formattedDateString = formattedDateString;
 }
 
 function tabNameToIndex(name: string): number {

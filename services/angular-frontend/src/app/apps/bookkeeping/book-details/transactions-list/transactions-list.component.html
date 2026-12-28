@@ -19,7 +19,7 @@
     </ng-container>
     <ng-container matColumnDef="date">
       <th mat-header-cell *matHeaderCellDef>{{ "bookkeeping.transactions.label.date" | transloco }}</th>
-      <td mat-cell *matCellDef="let element">{{ element.date.toLocaleDateString() }}</td>
+      <td mat-cell *matCellDef="let element">{{ formattedDateString(element.date) }}</td>
     </ng-container>
     <ng-container matColumnDef="text">
       <th mat-header-cell *matHeaderCellDef>{{ "bookkeeping.transactions.label.text" | transloco }}</th>

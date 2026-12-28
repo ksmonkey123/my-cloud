@@ -12,6 +12,7 @@ import {MatSlideToggle, MatSlideToggleChange} from "@angular/material/slide-togg
 import {BookSummary} from "../model/bookSummary";
 import {BookListService} from "./book-list.service";
 import {takeUntil} from "rxjs";
+import {formattedDateString} from "../../../utils";
 
 @Component({
   selector: 'app-bookkeeping',
@@ -60,6 +61,7 @@ export class BookListComponent extends BaseDataComponent<BookSummary[]> implemen
   }
 
   protected readonly ProcessingState = ProcessingState;
+  protected readonly formattedDateString = formattedDateString;
 }
 
 interface BookListComponentState {

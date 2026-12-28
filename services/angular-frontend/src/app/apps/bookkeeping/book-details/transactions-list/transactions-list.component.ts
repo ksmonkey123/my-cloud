@@ -27,6 +27,7 @@ import {TranslocoPipe} from "@jsverse/transloco";
 import {AccountSummary, Book} from "../../model/book";
 import {BookingRecord} from "../../model/bookingRecord";
 import {MoneyUtil} from "../../model/moneyUtil";
+import {formattedDateString} from "../../../../utils";
 
 @Component({
   selector: 'app-transactions-list',
@@ -114,4 +115,6 @@ export class TransactionsListComponent implements OnDestroy {
   handlePageEvent(event: PageEvent) {
     this.service.loadBookings(this.book!.id, event.pageIndex, event.pageSize)
   }
+
+  protected readonly formattedDateString = formattedDateString;
 }
