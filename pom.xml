@@ -10,14 +10,14 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.1</version>
     </parent>
 
     <properties>
         <java.version>25</java.version>
-        <kotlin.version>2.4.21</kotlin.version>
-        <shedlock.version>7.11.0</shedlock.version>
-        <mockk.version>1.14.12</mockk.version>
+        <kotlin.version>2.5.0</kotlin.version>
+        <shedlock.version>7.13.0</shedlock.version>
+        <mockk.version>1.14.13</mockk.version>
         <final.jar.name>${project.artifactId}-${project.version}</final.jar.name>
         <docker.buildArg.JAR_NAME>${final.jar.name}</docker.buildArg.JAR_NAME>
         <argLine/>
@@ -55,7 +55,7 @@
             <dependency>
                 <groupId>org.apache.poi</groupId>
                 <artifactId>poi-ooxml</artifactId>
-                <version>6.0.0</version>
+                <version>6.0.1</version>
             </dependency>
             <!-- Pdfbox -->
             <dependency>
@@ -179,7 +179,7 @@
             <plugin>
                 <groupId>com.github.danielflower.mavenplugins</groupId>
                 <artifactId>multi-module-maven-release-plugin</artifactId>
-                <version>3.8.0</version>
+                <version>3.8.5</version>
                 <configuration>
                     <noChangesAction>ReleaseAll</noChangesAction>
                     <pushTags>false</pushTags>
